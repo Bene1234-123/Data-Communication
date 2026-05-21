@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Communication - Learning Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">📡</span>
+                <span class="logo-text">Data Communication</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#profile" class="nav-link">Profile</a></li>
+                <li><a href="#fundamentals" class="nav-link">Fundamentals</a></li>
+                <li><a href="#protocols" class="nav-link">Protocols</a></li>
+                <li><a href="#security" class="nav-link">Security</a></li>
+                <li><a href="#technologies" class="nav-link">Technologies</a></li>
+                <li><a href="#video" class="nav-link">Video</a></li>
+                <li><a href="#assignment" class="nav-link">Assignment</a></li>
+                <li><a href="#resources" class="nav-link">Resources</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Profile Section -->
+        <section id="profile" class="profile-section">
+        <div class="profile-container">
+            <h2>Data Communication Collection</h2>
+            <p class="profile-subtitle">Showcasing data transmission, network, security, satellite and other data communication related themes.</p>
+            <div class="collection-menu">
+                <a href="#fundamentals" class="collection-menu-item">Transmission</a>
+                <a href="#protocols" class="collection-menu-item">Network Protocols</a>
+                <a href="#security" class="collection-menu-item">Security</a>
+                <a href="#technologies" class="collection-menu-item">Satellite & Tools</a>
+                <a href="#video" class="collection-menu-item">Video</a>
+                <a href="#resources" class="collection-menu-item">Resources</a>
+            </div>
+            <div class="collection-copy">
+                <p>Explore the fundamental topics that power modern data communication systems. This curated collection presents the most important themes in a clean, easy-to-read format for students, developers, and professionals.</p>
+            </div>
+            <div class="profile-card profile-card-static">
+                <div class="profile-info">
+                    <h3>Benedicta Nkansah Adoma</h3>
+                    <p class="bio">I am an IT student at PU aspiring to become a Database Administrator and go into cloud security engineering too. I have a passion in teaching and I love singing, dancing, reading and writing poems.</p>
+                </div>
+                <div class="profile-image">
+                    <img src="image/Vee.jpg" alt="Profile">
+                    <p class="student-id student-id-image">Student ID: PUIT/24110009</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 1: Fundamentals -->
+    <section id="fundamentals" class="content-section">
+        <div class="section-container">
+            <h2>1. Data Communication Fundamentals</h2>
+            
+            <div class="subsection">
+                <h3>What is Data Communication?</h3>
+                <p>Data communication refers to the exchange of data between two devices via some form of transmission medium. It is the fundamental basis of all modern networking and telecommunications. The process involves transmitting information from a sender to a receiver through a communication channel.</p>
+                <div class="key-points">
+                    <ul>
+                        <li><strong>Sender:</strong> The device that sends the data</li>
+                        <li><strong>Receiver:</strong> The device that receives the data</li>
+                        <li><strong>Medium:</strong> The physical path through which data travels</li>
+                        <li><strong>Protocol:</strong> The rules governing communication</li>
+                        <li><strong>Message:</strong> The data being transmitted</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Data Signals</h3>
+                <p>Data signals are the physical means of carrying information. They can be analog or digital, representing data through continuous or discrete waves.</p>
+                <div class="signal-types">
+                    <div class="type-card">
+                        <h4>Analog Signals</h4>
+                        <p>Continuous waves that vary in amplitude and frequency. Used in older telephone systems and radio broadcasting.</p>
+                    </div>
+                    <div class="type-card">
+                        <h4>Digital Signals</h4>
+                        <p>Discrete signals represented by binary values (0 and 1). Used in modern computer networks and digital communication.</p>
+                    </div>
+                    <div class="type-card">
+                        <h4>Signal Conversion</h4>
+                        <p>Modulation converts digital signals to analog for transmission, while demodulation converts analog back to digital.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Transmission Modes</h3>
+                <div class="transmission-table">
+                    <div class="table-row header">
+                        <div class="table-cell">Mode</div>
+                        <div class="table-cell">Description</div>
+                        <div class="table-cell">Example</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell"><strong>Simplex</strong></div>
+                        <div class="table-cell">One-way communication</div>
+                        <div class="table-cell">Television broadcast</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell"><strong>Half-Duplex</strong></div>
+                        <div class="table-cell">Two-way but not simultaneous</div>
+                        <div class="table-cell">Walkie-talkie</div>
+                    </div>
+                    <div class="table-row">
+                        <div class="table-cell"><strong>Full-Duplex</strong></div>
+                        <div class="table-cell">Two-way simultaneous</div>
+                        <div class="table-cell">Telephone call</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Protocols & Models -->
+    <section id="protocols" class="content-section">
+        <div class="section-container">
+            <h2>2. Network Protocols & Models</h2>
+
+            <div class="subsection">
+                <h3>OSI Model (7 Layers)</h3>
+                <p>The Open Systems Interconnection (OSI) model is a conceptual framework that standardizes the functions of a telecommunication system into seven abstraction layers.</p>
+                <div class="osi-model">
+                    <div class="osi-layer" style="background: #ff6b6b;">
+                        <div class="layer-number">Layer 7</div>
+                        <div class="layer-name">Application</div>
+                        <div class="layer-example">HTTP, FTP, SMTP</div>
+                    </div>
+                    <div class="osi-layer" style="background: #ff8c42;">
+                        <div class="layer-number">Layer 6</div>
+                        <div class="layer-name">Presentation</div>
+                        <div class="layer-example">Encryption, Compression</div>
+                    </div>
+                    <div class="osi-layer" style="background: #ffd93d;">
+                        <div class="layer-number">Layer 5</div>
+                        <div class="layer-name">Session</div>
+                        <div class="layer-example">Session Mgmt</div>
+                    </div>
+                    <div class="osi-layer" style="background: #6bcf7f;">
+                        <div class="layer-number">Layer 4</div>
+                        <div class="layer-name">Transport</div>
+                        <div class="layer-example">TCP, UDP</div>
+                    </div>
+                    <div class="osi-layer" style="background: #4d96ff;">
+                        <div class="layer-number">Layer 3</div>
+                        <div class="layer-name">Network</div>
+                        <div class="layer-example">IP, Router</div>
+                    </div>
+                    <div class="osi-layer" style="background: #a78bfa;">
+                        <div class="layer-number">Layer 2</div>
+                        <div class="layer-name">Data Link</div>
+                        <div class="layer-example">MAC, Switch</div>
+                    </div>
+                    <div class="osi-layer" style="background: #c084fc;">
+                        <div class="layer-number">Layer 1</div>
+                        <div class="layer-name">Physical</div>
+                        <div class="layer-example">Cables, Signals</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>TCP/IP Model</h3>
+                <p>The TCP/IP (Transmission Control Protocol/Internet Protocol) model is the practical implementation used on the internet, consisting of 4 layers.</p>
+                <div class="tcpip-model">
+                    <div class="tcpip-layer">
+                        <h4>Application Layer</h4>
+                        <p>HTTP, HTTPS, FTP, SMTP, DNS, SSH, Telnet</p>
+                    </div>
+                    <div class="tcpip-layer">
+                        <h4>Transport Layer</h4>
+                        <p>TCP (reliable), UDP (fast), SCTP</p>
+                    </div>
+                    <div class="tcpip-layer">
+                        <h4>Internet Layer</h4>
+                        <p>IP (IPv4, IPv6), ICMP, IGMP</p>
+                    </div>
+                    <div class="tcpip-layer">
+                        <h4>Link Layer</h4>
+                        <p>Ethernet, WiFi, PPP, Frame Relay</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Key Differences</h3>
+                <table class="comparison-table">
+                    <tr>
+                        <th>Aspect</th>
+                        <th>OSI Model</th>
+                        <th>TCP/IP Model</th>
+                    </tr>
+                    <tr>
+                        <td>Layers</td>
+                        <td>7 layers</td>
+                        <td>4 layers</td>
+                    </tr>
+                    <tr>
+                        <td>Approach</td>
+                        <td>Theoretical/Generic</td>
+                        <td>Practical/Implementation</td>
+                    </tr>
+                    <tr>
+                        <td>Development</td>
+                        <td>Before implementation</td>
+                        <td>After implementation</td>
+                    </tr>
+                    <tr>
+                        <td>Usage</td>
+                        <td>Teaching/Learning</td>
+                        <td>Actual networking</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Security -->
+    <section id="security" class="content-section">
+        <div class="section-container">
+            <h2>3. Security in Data Communication</h2>
+
+            <div class="subsection">
+                <h3>CIA Triad</h3>
+                <p>The CIA Triad is the foundation of information security, consisting of three key principles:</p>
+                <div class="cia-triad">
+                    <div class="cia-component">
+                        <div class="cia-icon">🔒</div>
+                        <h4>Confidentiality</h4>
+                        <p>Ensuring that information is accessible only to authorized individuals. Data should be encrypted and protected from unauthorized access.</p>
+                    </div>
+                    <div class="cia-component">
+                        <div class="cia-icon">✓</div>
+                        <h4>Integrity</h4>
+                        <p>Ensuring that data is accurate, complete, and has not been altered by unauthorized parties. Using hash functions and digital signatures maintains integrity.</p>
+                    </div>
+                    <div class="cia-component">
+                        <div class="cia-icon">🟢</div>
+                        <h4>Availability</h4>
+                        <p>Ensuring that information and services are accessible when needed. Systems should be protected against denial-of-service attacks and have backup mechanisms.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>PGP (Pretty Good Privacy)</h3>
+                <p>PGP is a cryptographic software that provides digital signatures and encryption for emails and file storage, using a combination of symmetric and asymmetric encryption.</p>
+                <div class="pgp-features">
+                    <h4>Key Features:</h4>
+                    <ul>
+                        <li><strong>Public Key Cryptography:</strong> Uses a key pair for encryption and decryption</li>
+                        <li><strong>Digital Signature:</strong> Verifies the authenticity and non-repudiation of messages</li>
+                        <li><strong>Key Management:</strong> Secure storage and exchange of cryptographic keys</li>
+                        <li><strong>Compression:</strong> Automatically compresses data before encryption</li>
+                        <li><strong>Email Integration:</strong> Works seamlessly with email clients</li>
+                    </ul>
+                </div>
+                <div class="pgp-process">
+                    <h4>How PGP Works:</h4>
+                    <ol>
+                        <li>Original message is compressed</li>
+                        <li>Compressed message is encrypted with a session key (symmetric encryption)</li>
+                        <li>Session key is encrypted with recipient's public key</li>
+                        <li>Encrypted message and encrypted key are sent together</li>
+                        <li>Recipient uses private key to decrypt the session key</li>
+                        <li>Session key is used to decrypt the message</li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Cryptography Tools</h3>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <h4>Kleopatra</h4>
+                        <p>A certificate manager and unified crypto CLI for Windows. It provides a user-friendly interface for managing GPG/PGP certificates and encryption keys. Useful for file encryption and digital signatures.</p>
+                    </div>
+                    <div class="tool-card">
+                        <h4>Telegram</h4>
+                        <p>A messaging platform with end-to-end encryption (Secret Chats feature). Uses MTProto protocol for secure communication, protecting messages from interception.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Technologies & Tools -->
+    <section id="technologies" class="content-section">
+        <div class="section-container">
+            <h2>4. Communication Technologies & Tools</h2>
+
+            <div class="subsection">
+                <h3>Morse Code</h3>
+                <p>Morse code is a method of encoding characters as sequences of dots and dashes, historically used in telegraphy. Each character is represented by a unique combination of short (<strong>.</strong>) and long (<strong>—</strong>) signals.</p>
+                <div class="morse-section">
+                    <h4>Telegraph Diagram</h4>
+                    <div class="telegraph">
+                        <svg width="100%" height="300" viewBox="0 0 800 300" style="max-width: 600px; margin: 20px auto; display: block;">
+                            <!-- Left station -->
+                            <g id="left-station">
+                                <rect x="20" y="100" width="100" height="120" fill="#e8f4f8" stroke="#333" stroke-width="2"/>
+                                <text x="70" y="125" text-anchor="middle" font-weight="bold">Sender</text>
+                                
+                                <!-- Telegraph key -->
+                                <circle cx="50" cy="165" r="8" fill="#666"/>
+                                <line x1="50" y1="148" x2="50" y2="158" stroke="#333" stroke-width="3"/>
+                                <text x="70" y="170" font-size="12">Key</text>
+                                
+                                <!-- Battery -->
+                                <rect x="45" y="190" width="10" height="20" fill="#cc0000"/>
+                                <text x="70" y="205" font-size="12">Battery</text>
+                            </g>
+
+                            <!-- Telegraph wire -->
+                            <g id="wire">
+                                <path d="M 120 160 Q 400 80 680 160" stroke="#8B7355" stroke-width="4" fill="none"/>
+                                <text x="400" y="70" text-anchor="middle" font-size="12" font-weight="bold">Telegraph Wire</text>
+                            </g>
+
+                            <!-- Right station -->
+                            <g id="right-station">
+                                <rect x="680" y="100" width="100" height="120" fill="#e8f4f8" stroke="#333" stroke-width="2"/>
+                                <text x="730" y="125" text-anchor="middle" font-weight="bold">Receiver</text>
+                                
+                                <!-- Electromagnet -->
+                                <circle cx="710" cy="165" r="8" fill="#666"/>
+                                <path d="M 710 150 Q 700 155 710 160" stroke="#333" stroke-width="2" fill="none"/>
+                                <path d="M 710 150 Q 720 155 710 160" stroke="#333" stroke-width="2" fill="none"/>
+                                <text x="730" y="170" font-size="12">Solenoid</text>
+                                
+                                <!-- Receiver device -->
+                                <rect x="705" y="190" width="10" height="20" fill="#0066cc"/>
+                                <text x="730" y="205" font-size="12">Printer</text>
+                            </g>
+
+                            <!-- Sample morse code -->
+                            <g id="morse-text">
+                                <text x="400" y="260" text-anchor="middle" font-family="monospace" font-size="14" font-weight="bold">
+                                    Example: A = ·— , B = —··· , C = —·—·
+                                </text>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Satellite Communication</h3>
+                <p>Satellite communication involves transmitting signals to orbiting satellites which relay the signal to Earth stations. It enables long-distance communication over large geographical areas.</p>
+                <div class="satellite-info">
+                    <div class="info-card">
+                        <h4>Advantages</h4>
+                        <ul>
+                            <li>Wide geographical coverage</li>
+                            <li>No need for ground infrastructure</li>
+                            <li>Unaffected by terrain</li>
+                            <li>Higher bandwidth potential</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h4>Types of Satellites</h4>
+                        <ul>
+                            <li><strong>LEO:</strong> Low Earth Orbit (500-2000 km)</li>
+                            <li><strong>MEO:</strong> Medium Earth Orbit (5000-15000 km)</li>
+                            <li><strong>GEO:</strong> Geostationary Orbit (36000 km)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="subsection">
+                <h3>Cisco Packet Tracer</h3>
+                <p>Cisco Packet Tracer is a network simulation software used for designing, configuring, and troubleshooting networks. It allows students and professionals to practice networking concepts in a virtual environment.</p>
+                <div class="cisco-features">
+                    <h4>Key Features:</h4>
+                    <ul>
+                        <li>Visual network design and topology creation</li>
+                        <li>Device configuration (routers, switches, PCs)</li>
+                        <li>Real-time packet analysis and tracking</li>
+                        <li>Multiple simulation modes (Realtime and Simulation)</li>
+                        <li>Pre-built labs and activities</li>
+                        <li>Assessment capabilities for learning</li>
+                    </ul>
+                </div>
+                <div class="cisco-benefits">
+                    <h4>Benefits:</h4>
+                    <p>Packet Tracer provides hands-on experience with networking without requiring expensive physical equipment. Students can experiment with network configurations, test different protocols, and troubleshoot issues in a safe, virtual environment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section id="video" class="content-section">
+        <div class="section-container">
+            <h2>Video Learning</h2>
+            <div class="subsection">
+                <p>Watch the embedded data communication video here. It will play directly on this page without taking you to the YouTube website.</p>
+                <div class="video-container">
+                    <iframe src="https://www.youtube.com/embed/D1bEGCSYtLpDjJkC?autoplay=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Assignment Section -->
+    <section id="assignment" class="content-section">
+        <div class="section-container">
+            <h2>Assignment</h2>
+            <div class="subsection">
+                <p>Open the full assignment document from here. This section is linked directly from the resources menu so you can access the assignment content in the same page structure.</p>
+                <div class="assignment-card">
+                    <p class="assignment-note">Document: DATA COMMUNICATION Ass.docx</p>
+                    <a href="Assignment.pdf" target="_blank" class="btn-resource">
+                        📄 Go to Assignment
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Applications & Future -->
+    <section id="inspiration" class="content-section inspiration-bg">
+        <div class="section-container">
+            <h2>5. What Inspires Me About Data Communication</h2>
+            
+            <div class="inspiration-content">
+                <div class="inspiration-card">
+                    <div class="inspiration-emoji">🌐</div>
+                    <h3>Global Connectivity</h3>
+                    <p>The ability to connect people across continents and overcome geographical limitations inspires me. Data communication has enabled instant communication and collaboration worldwide, breaking barriers and fostering global communities.</p>
+                </div>
+
+                <div class="inspiration-card">
+                    <div class="inspiration-emoji">🔒</div>
+                    <h3>Security & Privacy</h3>
+                    <p>Understanding how to protect sensitive information through encryption and security protocols is crucial in today's digital age. The evolution of cybersecurity practices ensures our data remains safe and private.</p>
+                </div>
+
+                <div class="inspiration-card">
+                    <div class="inspiration-emoji">⚡</div>
+                    <h3>Innovation & Evolution</h3>
+                    <p>From Morse code to 5G networks, data communication has continuously evolved. This rapid innovation drive pushes boundaries and creates opportunities for solving complex communication challenges.</p>
+                </div>
+
+                <div class="inspiration-card">
+                    <div class="inspiration-emoji">🤝</div>
+                    <h3>Collective Knowledge</h3>
+                    <p>Data communication enables the sharing of knowledge across institutions and individuals. The standardized protocols and models allow seamless collaboration and learning across the globe.</p>
+                </div>
+
+                <div class="inspiration-card">
+                    <div class="inspiration-emoji">🚀</div>
+                    <h3>Future Possibilities</h3>
+                    <p>Emerging technologies like 5G, IoT, and quantum communication promise unprecedented capabilities. The future of data communication excites me with unlimited possibilities to enhance human connectivity.</p>
+                </div>
+
+                <div class="inspiration-card">
+                    <div class="inspiration-emoji">📚</div>
+                    <h3>Continuous Learning</h3>
+                    <p>The complexity and breadth of data communication challenges pushes continuous learning. Every concept learned opens new perspectives and deeper understanding of how our digital world functions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Resources -->
+    <section id="resources" class="content-section">
+        <div class="section-container">
+            <h2>Resources & References</h2>
+
+            
+            <div class="resources-container">
+                <div class="resource-card">
+                    <div class="resource-icon">📋</div>
+                    <h3>Assignment & Submission</h3>
+                    <p>Access the complete data communication assignment document with all requirements and guidelines.</p>
+                    <a href="#assignment" class="btn-resource">
+                        📥 Go to Assignment
+                    </a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">🎥</div>
+                    <h3>Video Learning</h3>
+
+                    <a href="#video" class="btn-resource">
+                        ▶️ Open Video
+                    </a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">📖</div>
+                    <h3>Key References</h3>
+                    <p>Essential reading materials and documentation for deeper understanding of data communication concepts.</p>
+                    <ul class="reference-list">
+                        <li>Kurose & Ross: Computer Networking</li>
+                        <li>IEEE Standards for Communication Protocols</li>
+                        <li>Cisco Networking Academy Materials</li>
+                        <li>RFC Documentation (Internet Standards)</li>
+                    </ul>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">🛠️</div>
+                    <h3>Tools & Software</h3>
+                    <p>Essential tools for hands-on learning and practice in data communication.</p>
+                    <ul class="tool-list">
+                        <li>Cisco Packet Tracer</li>
+                        <li>Wireshark (Network Protocol Analyzer)</li>
+                        <li>Kleopatra (Encryption Tools)</li>
+                        <li>Telegram (Secure Messaging)</li>
+                    </ul>
+                </div>
+
+                <div class="resource-card github-card">
+                    <div class="resource-icon">💻</div>
+                    <h3>GitHub Profile</h3>
+                    <p>Visit my GitHub page for project work, code samples, and additional resources.</p>
+                    <a href="https://github.com/Bene1234-123" target="_blank" rel="noopener noreferrer" class="btn-resource github-btn">
+                        🔗 Open GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <p>&copy; Data Communication</p>
+                <p>Created with passion for understanding modern communication technologies.</p>
+            </div>
+            <a href="https://github.com/Bene1234-123" target="_blank" rel="noopener noreferrer" class="footer-link">
+                🔗 Visit GitHub
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
